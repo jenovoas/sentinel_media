@@ -39,7 +39,6 @@ id_rsa*
 *.swp
 *.swo
 .DS_Store
-.gemini/
 brain/
 task.md
 implementation_plan.md
@@ -57,7 +56,3 @@ yarn-debug.log*
 yarn-error.log*
 .turbo/
 
-.playwright-mcp/
-# Added by code-review-graph
-.code-review-graph/
-.claude/settings.json.bak.*
